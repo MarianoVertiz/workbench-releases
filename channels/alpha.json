@@ -1,10 +1,10 @@
 {
   "channel": "alpha",
-  "version": "3.0.20-alpha",
-  "file": "Workbench-Setup-3.0.20-alpha.exe",
-  "url": "https://github.com/MarianoVertiz/workbench-releases/releases/download/v3.0.20-alpha/Workbench-Setup-3.0.20-alpha.exe",
-  "size": 128558824,
-  "sha256": "170aa784309311d1567734f62a42b57019ce445afbdbf561486175e026bef2f9",
-  "notes": "One file viewer opens every file, and the Library holds the files you or a session marked.",
-  "published_at": "2026-11-27T20:30:38Z"
+  "version": "3.0.21-alpha",
+  "file": "Workbench-Setup-3.0.21-alpha.exe",
+  "url": "https://github.com/MarianoVertiz/workbench-releases/releases/download/v3.0.21-alpha/Workbench-Setup-3.0.21-alpha.exe",
+  "size": 134349968,
+  "sha256": "259d5f3c0a04c7d52c9b9a9fa6198b1e71589d2ac524eb1a7ce1af2ecb2deda4",
+  "notes": "Two looks, Panels and Glass, switched in Settings, General, and voice dictation in the composer.",
+  "published_at": "2026-12-01T03:48:58Z"
 }
