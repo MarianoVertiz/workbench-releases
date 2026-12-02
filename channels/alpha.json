@@ -1,10 +1,10 @@
 {
   "channel": "alpha",
-  "version": "3.0.21-alpha",
-  "file": "Workbench-Setup-3.0.21-alpha.exe",
-  "url": "https://github.com/MarianoVertiz/workbench-releases/releases/download/v3.0.21-alpha/Workbench-Setup-3.0.21-alpha.exe",
-  "size": 134349968,
-  "sha256": "259d5f3c0a04c7d52c9b9a9fa6198b1e71589d2ac524eb1a7ce1af2ecb2deda4",
-  "notes": "Two looks, Panels and Glass, switched in Settings, General, and voice dictation in the composer.",
-  "published_at": "2026-12-01T03:48:58Z"
+  "version": "3.0.22-alpha",
+  "file": "Workbench-Setup-3.0.22-alpha.exe",
+  "url": "https://github.com/MarianoVertiz/workbench-releases/releases/download/v3.0.22-alpha/Workbench-Setup-3.0.22-alpha.exe",
+  "size": 134350232,
+  "sha256": "edc04ae9c944c346cf1e38a07c6cc9f42cd68a0253dc8fab07543d763ddf8982",
+  "notes": "Glass is the default look, with a near-black dark ground, new composers with the microphone, a list and a grid in the Library, and an X on a split tile.",
+  "published_at": "2026-12-02T15:09:35Z"
 }
