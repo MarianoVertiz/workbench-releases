@@ -1,10 +1,10 @@
 {
   "channel": "alpha",
-  "version": "3.0.22-alpha",
-  "file": "Workbench-Setup-3.0.22-alpha.exe",
-  "url": "https://github.com/MarianoVertiz/workbench-releases/releases/download/v3.0.22-alpha/Workbench-Setup-3.0.22-alpha.exe",
-  "size": 134350232,
-  "sha256": "edc04ae9c944c346cf1e38a07c6cc9f42cd68a0253dc8fab07543d763ddf8982",
-  "notes": "Glass is the default look, with a near-black dark ground, new composers with the microphone, a list and a grid in the Library, and an X on a split tile.",
-  "published_at": "2026-12-02T15:09:35Z"
+  "version": "3.0.23-alpha",
+  "file": "Workbench-Setup-3.0.23-alpha.exe",
+  "url": "https://github.com/MarianoVertiz/workbench-releases/releases/download/v3.0.23-alpha/Workbench-Setup-3.0.23-alpha.exe",
+  "size": 134369736,
+  "sha256": "4497fd15d35dd32c5dee807e36c9f198e7af5bc8df566e16348ccb918e3ec1d2",
+  "notes": "Smoother scrolling and animations in Glass, faster app and session starts, Gemini in Auto without a prompt for each call, proposal cards you can edit before Start, and Add a workspace in the sidebar.",
+  "published_at": "2026-12-04T04:20:11Z"
 }
