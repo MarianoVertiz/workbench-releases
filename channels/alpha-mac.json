@@ -1,10 +1,10 @@
 {
   "channel": "alpha-mac",
-  "version": "3.0.19-alpha",
-  "file": "Workbench-3.0.19-alpha-arm64.zip",
-  "url": "https://github.com/MarianoVertiz/workbench-releases/releases/download/v3.0.19-alpha-mac/Workbench-3.0.19-alpha-arm64.zip",
-  "size": 123109053,
-  "sha256": "4ec6eec3dd94c4340054655fd3595a79e463c364f4e5982f83ec7afe1a018e1d",
-  "notes": "New sessions and phone access ask before they act, permission cards speak plainly, and the build carries its notices and terms.",
-  "published_at": "2026-11-27T04:52:07Z"
+  "version": "3.0.23-alpha",
+  "file": "Workbench-3.0.23-alpha-arm64.zip",
+  "url": "https://github.com/MarianoVertiz/workbench-releases/releases/download/v3.0.23-alpha-mac/Workbench-3.0.23-alpha-arm64.zip",
+  "size": 132314655,
+  "sha256": "894d8117c13319629624fc9dda569524e1d6db701af87c422ea2781645c5bca1",
+  "notes": "Smoother scrolling and animations in Glass, faster app and session starts, Gemini in Auto without a prompt for each call, proposal cards you can edit before Start, and Add a workspace in the sidebar.",
+  "published_at": "2026-12-04T16:44:49Z"
 }
