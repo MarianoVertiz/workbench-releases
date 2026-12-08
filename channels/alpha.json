@@ -1,10 +1,10 @@
 {
   "channel": "alpha",
-  "version": "3.0.23-alpha",
-  "file": "Workbench-Setup-3.0.23-alpha.exe",
-  "url": "https://github.com/MarianoVertiz/workbench-releases/releases/download/v3.0.23-alpha/Workbench-Setup-3.0.23-alpha.exe",
-  "size": 134369736,
-  "sha256": "4497fd15d35dd32c5dee807e36c9f198e7af5bc8df566e16348ccb918e3ec1d2",
-  "notes": "Smoother scrolling and animations in Glass, faster app and session starts, Gemini in Auto without a prompt for each call, proposal cards you can edit before Start, and Add a workspace in the sidebar.",
-  "published_at": "2026-12-04T04:20:11Z"
+  "version": "3.0.24-alpha",
+  "file": "Workbench-Setup-3.0.24-alpha.exe",
+  "url": "https://github.com/MarianoVertiz/workbench-releases/releases/download/v3.0.24-alpha/Workbench-Setup-3.0.24-alpha.exe",
+  "size": 134371680,
+  "sha256": "cf50cb70e51a97478b9c70a478b68007a5323d75c0dc146ce435669fed0c37f9",
+  "notes": "Glass is the one look, Changes live in Files with Merge in the thread, Home is Workbot, Codex asks before a project's MCP servers start, split view keeps its grid, dictation keeps every word, and the sidebar and other choices survive a restart.",
+  "published_at": "2026-12-08T02:03:52Z"
 }
