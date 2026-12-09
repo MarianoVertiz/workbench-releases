@@ -1,10 +1,10 @@
 {
   "channel": "alpha",
-  "version": "3.0.24-alpha",
-  "file": "Workbench-Setup-3.0.24-alpha.exe",
-  "url": "https://github.com/MarianoVertiz/workbench-releases/releases/download/v3.0.24-alpha/Workbench-Setup-3.0.24-alpha.exe",
-  "size": 134371680,
-  "sha256": "cf50cb70e51a97478b9c70a478b68007a5323d75c0dc146ce435669fed0c37f9",
-  "notes": "Glass is the one look, Changes live in Files with Merge in the thread, Home is Workbot, Codex asks before a project's MCP servers start, split view keeps its grid, dictation keeps every word, and the sidebar and other choices survive a restart.",
-  "published_at": "2026-12-08T02:03:52Z"
+  "version": "3.0.25-alpha",
+  "file": "Workbench-Setup-3.0.25-alpha.exe",
+  "url": "https://github.com/MarianoVertiz/workbench-releases/releases/download/v3.0.25-alpha/Workbench-Setup-3.0.25-alpha.exe",
+  "size": 142729232,
+  "sha256": "e4e0c052d2ddcc20c46c03db147c9b3390369e13c0d1d81c4ca7e21768d0bac2",
+  "notes": "Each project gets a bot of its own, Glass gains colour and grain, dictation can use the graphics card and shows words while you speak, Google sessions run on your own agy, the Library keeps deliverables and skills, and Workbench mentions a CLI's version only when it is too old.",
+  "published_at": "2026-12-09T23:32:01Z"
 }
