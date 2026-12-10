@@ -1,10 +1,10 @@
 {
   "channel": "alpha",
-  "version": "3.0.25-alpha",
-  "file": "Workbench-Setup-3.0.25-alpha.exe",
-  "url": "https://github.com/MarianoVertiz/workbench-releases/releases/download/v3.0.25-alpha/Workbench-Setup-3.0.25-alpha.exe",
-  "size": 142729232,
-  "sha256": "e4e0c052d2ddcc20c46c03db147c9b3390369e13c0d1d81c4ca7e21768d0bac2",
-  "notes": "Each project gets a bot of its own, Glass gains colour and grain, dictation can use the graphics card and shows words while you speak, Google sessions run on your own agy, the Library keeps deliverables and skills, and Workbench mentions a CLI's version only when it is too old.",
-  "published_at": "2026-12-09T23:32:01Z"
+  "version": "3.0.26-alpha",
+  "file": "Workbench-Setup-3.0.26-alpha.exe",
+  "url": "https://github.com/MarianoVertiz/workbench-releases/releases/download/v3.0.26-alpha/Workbench-Setup-3.0.26-alpha.exe",
+  "size": 142731832,
+  "sha256": "f3534feb63b1919886b517931a48ac26d2a02f11c4322fd775c9c7375531012d",
+  "notes": "A project has no bot until you make one with Create a bot, where you pick its name, look, model, effort and limits; the sidebar's Bots view draws properly again, each bot has a Pin button, and pinned bots line up in the top bar.",
+  "published_at": "2026-12-10T03:48:12Z"
 }
