@@ -1,10 +1,10 @@
 {
   "channel": "alpha",
-  "version": "3.0.27-alpha",
-  "file": "Workbench-Setup-3.0.27-alpha.exe",
-  "url": "https://github.com/MarianoVertiz/workbench-releases/releases/download/v3.0.27-alpha/Workbench-Setup-3.0.27-alpha.exe",
-  "size": 142738136,
-  "sha256": "ec62e3d7564b3e936d2055c05dc44ea436e7ec57f1f7f6ff882e28bb0df8fa25",
-  "notes": "A project's bot now takes its turn within seconds when its sessions finish, and can withdraw a card it proposed; Send while dictating stops the recording and sends the final words; a second recording no longer moves the text; and Settings, Dictation picks Cleanup's model.",
-  "published_at": "2026-12-10T07:45:08Z"
+  "version": "3.0.28-alpha",
+  "file": "Workbench-Setup-3.0.28-alpha.exe",
+  "url": "https://github.com/MarianoVertiz/workbench-releases/releases/download/v3.0.28-alpha/Workbench-Setup-3.0.28-alpha.exe",
+  "size": 142841856,
+  "sha256": "da7501ded9bc6ee47e5a7b8b594c6a269038fee1c00296832e2ba812b72e11c9",
+  "notes": "Several Claude and Codex accounts in Settings, Accounts, each with its own meter, and Switch account between turns; a limit on sessions at work at once that fits the computer; Done and Snooze for sessions whose work landed; a Workbot in each workspace, project bots that retire and wake, and a bot's team; sessions that reach other projects of their workspace; web pages in Workbench's own Chrome or Edge profile; and smoother long threads.",
+  "published_at": "2026-12-11T01:41:45Z"
 }
