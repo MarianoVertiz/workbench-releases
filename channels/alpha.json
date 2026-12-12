@@ -1,10 +1,10 @@
 {
   "channel": "alpha",
-  "version": "3.0.29-alpha",
-  "file": "Workbench-Setup-3.0.29-alpha.exe",
-  "url": "https://github.com/MarianoVertiz/workbench-releases/releases/download/v3.0.29-alpha/Workbench-Setup-3.0.29-alpha.exe",
-  "size": 142843464,
-  "sha256": "88967d3ffba51050c7fcc65ee20d75cb4a1b29f3f763e5c9b3584e538ab93798",
-  "notes": "One sidebar with Bots and Stream, a workspace switcher with its waiting count and a key to flip between two workspaces, and no band across the window's top; Workbench's own window buttons; a bot beside a session from the sidebar and a session in a bot page's side panel; each workspace shows its own Workbot; delegation fixes; and a model picker with Ultra, Fast mode and a bot's provider, model and effort.",
-  "published_at": "2026-12-12T00:01:42Z"
+  "version": "3.0.30-alpha",
+  "file": "Workbench-Setup-3.0.30-alpha.exe",
+  "url": "https://github.com/MarianoVertiz/workbench-releases/releases/download/v3.0.30-alpha/Workbench-Setup-3.0.30-alpha.exe",
+  "size": 142848936,
+  "sha256": "3447144187fca71abac390c1c148760ea35d3dcb9af12aae2954d1c7761ca557",
+  "notes": "Usage shows each Codex account's banked resets, read-only: Workbench never redeems a reset and never continues a session on its own; the machine performance advisory is gone and session limits stay; softer alerts with one Sounds switch; the offer to put a session away is one line that comes back, and a bot can ask whether a session is done; Library folders open in File Explorer; Save as position; and a Google turn that stops at a refused command now says so.",
+  "published_at": "2026-12-12T02:54:07Z"
 }
