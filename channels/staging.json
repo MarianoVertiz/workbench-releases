@@ -1,0 +1,10 @@
+{
+  "channel": "staging",
+  "version": "3.0.31-alpha",
+  "file": "Workbench-Setup-3.0.31-alpha.exe",
+  "url": "https://github.com/MarianoVertiz/workbench-releases/releases/download/v3.0.31-alpha/Workbench-Setup-3.0.31-alpha.exe",
+  "size": 142864952,
+  "sha256": "fc730271741aeda3699624a2e884c87862d1c7e0ccf0fc0f6abb40c3e920ef21",
+  "notes": "Windows staging candidate for testing. Workbench has a redesigned interface, model choices for proposals, bot settings, new sheet formulas, scatter plots and stacked bars. Visuals can use a snapshot of a local CSV. Collaborators cannot read workspaces in this version.",
+  "published_at": "2026-12-12T20:51:09Z"
+}
