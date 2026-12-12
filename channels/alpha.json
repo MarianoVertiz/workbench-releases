@@ -1,10 +1,10 @@
 {
   "channel": "alpha",
-  "version": "3.0.28-alpha",
-  "file": "Workbench-Setup-3.0.28-alpha.exe",
-  "url": "https://github.com/MarianoVertiz/workbench-releases/releases/download/v3.0.28-alpha/Workbench-Setup-3.0.28-alpha.exe",
-  "size": 142841856,
-  "sha256": "da7501ded9bc6ee47e5a7b8b594c6a269038fee1c00296832e2ba812b72e11c9",
-  "notes": "Several Claude and Codex accounts in Settings, Accounts, each with its own meter, and Switch account between turns; a limit on sessions at work at once that fits the computer; Done and Snooze for sessions whose work landed; a Workbot in each workspace, project bots that retire and wake, and a bot's team; sessions that reach other projects of their workspace; web pages in Workbench's own Chrome or Edge profile; and smoother long threads.",
-  "published_at": "2026-12-11T01:41:45Z"
+  "version": "3.0.29-alpha",
+  "file": "Workbench-Setup-3.0.29-alpha.exe",
+  "url": "https://github.com/MarianoVertiz/workbench-releases/releases/download/v3.0.29-alpha/Workbench-Setup-3.0.29-alpha.exe",
+  "size": 142843464,
+  "sha256": "88967d3ffba51050c7fcc65ee20d75cb4a1b29f3f763e5c9b3584e538ab93798",
+  "notes": "One sidebar with Bots and Stream, a workspace switcher with its waiting count and a key to flip between two workspaces, and no band across the window's top; Workbench's own window buttons; a bot beside a session from the sidebar and a session in a bot page's side panel; each workspace shows its own Workbot; delegation fixes; and a model picker with Ultra, Fast mode and a bot's provider, model and effort.",
+  "published_at": "2026-12-12T00:01:42Z"
 }
